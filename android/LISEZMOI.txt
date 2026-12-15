@@ -1,0 +1,13 @@
+PRONOS PMU - projet Android Studio
+==================================
+1. Installer Android Studio (version Koala 2024.1 ou plus recente).
+2. File > Open > choisir le dossier PronosPMU. Attendre la fin de "Gradle sync"
+   (Android Studio telecharge Gradle 8.7 et le SDK Android 34 si besoin ; accepter les licences).
+3. Build > Build Bundle(s) / APK(s) > Build APK(s).
+   L'APK est cree dans : app/build/outputs/apk/debug/app-debug.apk
+4. Copier l'APK sur le telephone, l'ouvrir, autoriser "Installer des applications inconnues".
+   (Ou brancher le telephone en mode debogage USB et cliquer sur Run.)
+
+Le code de l'application est dans app/src/main/assets/index.html.
+Les requetes PMU passent par Android (classe MainActivity.Bridge) : pas de blocage CORS.
+Le bouton "Export CSV" enregistre le fichier dans le dossier Telechargements.
